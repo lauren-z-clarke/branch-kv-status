@@ -1,0 +1,1 @@
+Reads git branch and tunnel metadata from stdin in Lua and outputs deterministically sorted key=value pairs ready for a Neovim statusline.
