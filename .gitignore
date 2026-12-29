@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.env.local
+*.bak
+lazy-lock.json
+node_modules/
